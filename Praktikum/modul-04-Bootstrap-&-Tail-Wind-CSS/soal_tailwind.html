@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Kampus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    <header id="beranda" class="bg-white border-b">
+        <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+            <h1 class="text-3xl font-bold">Toko Kampus</h1>
+            <p class="mt-2 text-gray-600">Perlengkapan kuliah untuk kebutuhan sehari-hari</p>
+            <nav class="mt-5 flex justify-center gap-6">
+                <a href="#beranda" class="text-blue-600 hover:text-blue-800">Beranda</a>
+                <a href="#produk" class="text-blue-600 hover:text-blue-800">Produk</a>
+                <a href="#kontak" class="text-blue-600 hover:text-blue-800">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+        <section id="produk">
+            <h2 class="text-2xl font-bold text-center mb-6">Produk Pilihan</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <article class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                    <img src="assets/buku-catatan.jpg" class="w-full h-48 object-cover rounded-md" alt="Buku catatan berwarna pink">
+                    <h3 class="mt-4 text-lg font-bold">Buku Catatan</h3>
+                    <p class="mt-1 font-semibold text-blue-700">Rp15.000</p>
+                    <p class="mt-2 text-gray-500 flex-grow">Buku untuk mencatat materi kuliah.</p>
+                    <a href="#detail-buku" class="mt-4 inline-block bg-blue-600 text-white text-center px-4 py-2 rounded-md hover:bg-blue-800">Lihat Detail</a>
+                </article>
+
+                <article class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                    <img src="assets/pulpen.jpg" class="w-full h-48 object-cover rounded-md" alt="Pulpen gel hitam Joyko">
+                    <h3 class="mt-4 text-lg font-bold">Pulpen</h3>
+                    <p class="mt-1 font-semibold text-blue-700">Rp5.000</p>
+                    <p class="mt-2 text-gray-500 flex-grow">Pulpen untuk menulis tugas dan catatan.</p>
+                    <a href="#detail-pulpen" class="mt-4 inline-block bg-blue-600 text-white text-center px-4 py-2 rounded-md hover:bg-blue-800">Lihat Detail</a>
+                </article>
+
+                <article class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                    <img src="assets/tumbler.jpg" class="w-full h-48 object-cover rounded-md" alt="Tumbler stainless steel dengan sedotan">
+                    <h3 class="mt-4 text-lg font-bold">Tumbler</h3>
+                    <p class="mt-1 font-semibold text-blue-700">Rp35.000</p>
+                    <p class="mt-2 text-gray-500 flex-grow">Botol minum untuk dibawa ke kampus.</p>
+                    <a href="#detail-tumbler" class="mt-4 inline-block bg-blue-600 text-white text-center px-4 py-2 rounded-md hover:bg-blue-800">Lihat Detail</a>
+                </article>
+
+                <article class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                    <img src="assets/tas-kuliah.jpg" class="w-full h-48 object-cover rounded-md" alt="Tas kuliah warna hitam">
+                    <h3 class="mt-4 text-lg font-bold">Tas Kuliah</h3>
+                    <p class="mt-1 font-semibold text-blue-700">Rp120.000</p>
+                    <p class="mt-2 text-gray-500 flex-grow">Tas untuk menyimpan buku dan alat tulis.</p>
+                    <a href="#detail-tas" class="mt-4 inline-block bg-blue-600 text-white text-center px-4 py-2 rounded-md hover:bg-blue-800">Lihat Detail</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="mt-12 space-y-5">
+            <h2 class="text-2xl font-bold text-center">Detail Produk</h2>
+            <article id="detail-buku" class="bg-white p-5 rounded-lg shadow-sm scroll-mt-4">
+                <h3 class="text-xl font-bold">Buku Catatan</h3>
+                <p class="mt-2 text-gray-600">Bahan sampul karton dengan kertas isi yang nyaman untuk menulis. Ukuran sekitar A5 sehingga mudah dibawa saat kuliah.</p>
+            </article>
+            <article id="detail-pulpen" class="bg-white p-5 rounded-lg shadow-sm scroll-mt-4">
+                <h3 class="text-xl font-bold">Pulpen</h3>
+                <p class="mt-2 text-gray-600">Pulpen gel dengan ujung 0,5 mm dan tinta hitam. Cocok digunakan untuk mencatat materi maupun mengerjakan tugas.</p>
+            </article>
+            <article id="detail-tumbler" class="bg-white p-5 rounded-lg shadow-sm scroll-mt-4">
+                <h3 class="text-xl font-bold">Tumbler</h3>
+                <p class="mt-2 text-gray-600">Terbuat dari bahan stainless steel dengan tutup bening dan sedotan. Bentuknya praktis untuk dibawa saat beraktivitas di kampus.</p>
+            </article>
+            <article id="detail-tas" class="bg-white p-5 rounded-lg shadow-sm scroll-mt-4">
+                <h3 class="text-xl font-bold">Tas Kuliah</h3>
+                <p class="mt-2 text-gray-600">Tas berwarna hitam dengan ruang utama yang cukup untuk buku, catatan, dan perlengkapan kuliah. Dilengkapi tali pegangan yang panjang.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer id="kontak" class="bg-gray-800 text-white mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+            <h2 class="text-xl font-bold">Toko Kampus</h2>
+            <p class="mt-2 text-gray-300">Email: toko@example.com</p>
+        </div>
+    </footer>
+</body>
+</html>
