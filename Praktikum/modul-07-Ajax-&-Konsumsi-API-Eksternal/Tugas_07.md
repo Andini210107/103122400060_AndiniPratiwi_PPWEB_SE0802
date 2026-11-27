@@ -165,14 +165,14 @@ Dokumentasi hasil pengerjaan dan pengujian program dapat dilihat melalui screens
 
 | No. | Dokumentasi Pengujian | File Screenshot |
 |---|---|---|
-| 1 | Tampilan utama Soal 01 | [01-soal01-utama.png](screenshot/01-soal01-utama.png) |
-| 2 | Pengujian error HTTP 404 | [02-soal01-error404.png](screenshot/02-soal01-error404.png) |
-| 3 | Pengujian API eksternal JSONPlaceholder | [03-soal01-api-eksternal.png](screenshot/03-soal01-api-eksternal.png) |
-| 4 | Pengujian GET berhasil pada Soal 02 | [04-soal02-berhasil.png](screenshot/04-soal02-berhasil.png) |
-| 5 | Pengujian GET dengan data kosong | [05-soal02-data-kosong.png](screenshot/05-soal02-data-kosong.png) |
-| 6 | Pengujian HTTP Error 503 | [06-soal02-error503.png](screenshot/06-soal02-error503.png) |
-| 7 | Pengujian GET dengan kondisi timeout | [07-soal02-timeout.png](screenshot/07-soal02-timeout.png) |
-| 8 | Pengujian pengiriman data POST | [08-soal02-post.png](screenshot/08-soal02-post.png) |
+| 1 | Tampilan utama Soal 01 | ![01-soal01-utama.png](screenshot/01-soal01-utama.png) |
+| 2 | Pengujian error HTTP 404 | ![02-soal01-error404.png](screenshot/02-soal01-error404.png) |
+| 3 | Pengujian API eksternal JSONPlaceholder | ![03-soal01-api-eksternal.png](screenshot/03-soal01-api-eksternal.png) |
+| 4 | Pengujian GET berhasil pada Soal 02 | ![04-soal02-berhasil.png](screenshot/04-soal02-berhasil.png) |
+| 5 | Pengujian GET dengan data kosong | ![05-soal02-data-kosong.png](screenshot/05-soal02-data-kosong.png) |
+| 6 | Pengujian HTTP Error 503 | ![06-soal02-error503.png](screenshot/06-soal02-error503.png) |
+| 7 | Pengujian GET dengan kondisi timeout | ![07-soal02-timeout.png](screenshot/07-soal02-timeout.png) |
+| 8 | Pengujian pengiriman data POST | ![08-soal02-post.png](screenshot/08-soal02-post.png) |
 
 ## Deskripsi
 
