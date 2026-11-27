@@ -1,4 +1,35 @@
-# Tugas Praktikum 02: HTML
+<div align="center">
+
+# LAPORAN PRAKTIKUM
+
+*Disusun untuk memenuhi Tugas Laporan Praktikum Mata Kuliah Perancangan dan Pemrograman Web*
+
+<br><br>
+
+<img src="TUP_Vertikal.png" alt="Deskripsi Gambar" width="300" height="300" />
+
+<br><br>
+
+**Disusun oleh :**
+
+| Nama | NIM |
+|---|---|
+| Andini Pratiwi | 103122400060 |
+
+<br><br>
+
+### PROGRAM STUDI S1 SOFTWARE ENGINEERING
+### TELKOM UNIVERSITY PURWOKERTO
+
+### 2026 / 2027
+
+</div>
+
+<br>
+
+---
+
+# Laporan Praktikum 02: HTML
 
 **Nama:** Andini Pratiwi <br>
 **NIM:** 103122400060 <br>
@@ -30,12 +61,11 @@ Gunakan elemen <label> pada setiap input agar form lebih mudah digunakan dan men
 aksesibilitas dasar.
 
 ## Program/Kode
-
 Tersedia di [Soal1.html](Soal1.html) dan [Soal2.html](Soal2.html)
 
 ## Output
-![alt text](Data_Mahasiswa.png)
-![alt text](Form_Pendaftaran.png)
+![alt text](gambar/Data_Mahasiswa.png)
+![alt text](gambar/Form_Pendaftaran.png)
 
 ## Deskripsi
 Pada soal pertama, saya membuat halaman HTML sederhana dengan tema Data Mahasiswa. Pada halaman tersebut terdapat judul “Data Mahasiswa” dan paragraf yang menjelaskan isi dari halaman. Saya juga menambahkan link menuju website Telkom University.

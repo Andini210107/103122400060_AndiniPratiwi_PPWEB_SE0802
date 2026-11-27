@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
+<img src="TUP_Vertikal.png" alt="Deskripsi Gambar" width="300" height="300" />
 
 <br><br>
 
@@ -150,12 +150,30 @@ Buat `index.html` dan `app.jsx` di folder `soal-02`. Siapkan elemen root pada bo
 
 
 ## Program/Kode
-Program Tersedia di [soal-01](Paket_Praktikum_AJAX/latihan-praktikan/soal-01) dan [soal-02](Paket_Praktikum_AJAX/latihan-praktikan/soal-02)
+
+Kode sumber program praktikum Modul 07 tersedia pada folder berikut:
+
+1. **Soal 01 – Portal Informasi Praktikum**  
+   [Buka Folder Soal 01](Paket_Praktikum_AJAX/latihan-praktikan/soal-01)
+
+2. **Soal 02 – Aplikasi Registrasi Peserta React**  
+   [Buka Folder Soal 02](Paket_Praktikum_AJAX/latihan-praktikan/soal-02)
 
 ## Output
-![alt text](<Screenshot 2026-11-05 234423.png>)
-![alt text](<Screenshot 2026-11-05 234639.png>)
+
+Dokumentasi hasil pengerjaan dan pengujian program dapat dilihat melalui screenshot berikut:
+
+| No. | Dokumentasi Pengujian | File Screenshot |
+|---|---|---|
+| 1 | Tampilan utama Soal 01 | [01-soal01-utama.png](screenshot/01-soal01-utama.png) |
+| 2 | Pengujian error HTTP 404 | [02-soal01-error404.png](screenshot/02-soal01-error404.png) |
+| 3 | Pengujian API eksternal JSONPlaceholder | [03-soal01-api-eksternal.png](screenshot/03-soal01-api-eksternal.png) |
+| 4 | Pengujian GET berhasil pada Soal 02 | [04-soal02-berhasil.png](screenshot/04-soal02-berhasil.png) |
+| 5 | Pengujian GET dengan data kosong | [05-soal02-data-kosong.png](screenshot/05-soal02-data-kosong.png) |
+| 6 | Pengujian HTTP Error 503 | [06-soal02-error503.png](screenshot/06-soal02-error503.png) |
+| 7 | Pengujian GET dengan kondisi timeout | [07-soal02-timeout.png](screenshot/07-soal02-timeout.png) |
+| 8 | Pengujian pengiriman data POST | [08-soal02-post.png](screenshot/08-soal02-post.png) |
 
 ## Deskripsi
-Soal 01 adalah portal informasi praktikum berbasis HTML dan JavaScript murni dengan dua bagian. Bagian pengumuman memuat file pengumuman.txt dengan XMLHttpRequest secara asynchronous. Kode memeriksa readyState dan status HTTP, lalu menampilkan responseText di elemen pre. Bagian direktori peserta memakai Fetch API untuk mengambil data dari mock lokal (/api/users?delay=1500) atau API eksternal JSONPlaceholder. Kode memeriksa response.ok lalu menampilkan maksimal tiga peserta beserta nama sumber dan jumlah datanya. Selama request berjalan, hanya tombol request yang dinonaktifkan. Kolom catatan, tombol Tambah hitungan dan waktu awal halaman tetap bisa dipakai dan tidak hilang karena halaman tidak dimuat ulang. Program juga menampilkan pesan gagal yang jelas untuk file tidak ditemukan (HTTP 404), HTTP gagal, gangguan jaringan, dan kegagalan API eksternal tanpa berpindah sumber otomatis. <br>
-Soal 02 adalah aplikasi registrasi peserta berbasis React dengan Axios. useState menyimpan data peserta, status loading, error, input formulir dan hasil pengiriman. useEffect menjalankan axios.get() saat halaman dibuka dan setiap kali skenario (Berhasil, Data kosong, Error HTTP, Timeout 700 ms) diganti atau tombol Muat ulang ditekan. Cleanup effect memakai AbortController dan penanda aktif, sehingga response lama tidak menimpa hasil pilihan terbaru. Formulir pendaftaran memakai preventDefault(), menolak nama yang kosong atau hanya berisi spasi, dan memvalidasi format email. Setelah itu data dikirim dengan axios.post("/api/users", objekData), dan response HTTP 201 (id 101, simulated true) ditampilkan terpisah dari daftar GET. Kedua halaman saya lengkapi dengan panel riwayat request sebagai bukti pengujian.
+
+Program praktikum Modul 07 dibuat untuk mempelajari penerapan AJAX dalam mengambil dan mengirim data secara asynchronous menggunakan JavaScript. Program terdiri dari dua bagian. Soal 01 menggunakan XMLHttpRequest (XHR) untuk memuat pengumuman dari file teks dan Fetch API untuk mengambil data peserta dari Mock API lokal maupun JSONPlaceholder. Soal 02 menggunakan React dan Axios untuk melakukan proses GET dan POST data peserta, dilengkapi beberapa skenario pengujian, yaitu pengambilan data berhasil, data kosong, HTTP Error 503, dan timeout. Program juga menerapkan penggunaan useState dan useEffect, validasi formulir, serta penanganan error agar proses komunikasi dengan API dapat berjalan dan ditampilkan dengan baik tanpa harus memuat ulang halaman.

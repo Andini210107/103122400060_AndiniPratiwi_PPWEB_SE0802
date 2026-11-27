@@ -1,4 +1,35 @@
-# Tugas Praktikum 03: CSS
+<div align="center">
+
+# LAPORAN PRAKTIKUM
+
+*Disusun untuk memenuhi Tugas Laporan Praktikum Mata Kuliah Perancangan dan Pemrograman Web*
+
+<br><br>
+
+<img src="TUP_Vertikal.png" alt="Deskripsi Gambar" width="300" height="300" />
+
+<br><br>
+
+**Disusun oleh :**
+
+| Nama | NIM |
+|---|---|
+| Andini Pratiwi | 103122400060 |
+
+<br><br>
+
+### PROGRAM STUDI S1 SOFTWARE ENGINEERING
+### TELKOM UNIVERSITY PURWOKERTO
+
+### 2026 / 2027
+
+</div>
+
+<br>
+
+---
+
+# Laporan Praktikum 03: CSS
 
 **Nama:** Andini Pratiwi <br>
 **NIM:** 103122400060 <br>
@@ -50,7 +81,6 @@ Pastikan kode dapat dijalankan menggunakan browser atau Live Server pada Visual 
 ## Program/Kode
 Soal 1 tersedia di [Soal 1](Soal1/index.html) [Style Soal 1](Soal1/style.css) <br>
 Soal 2 tersedia di [Soal 2](Soal2/index.html) [Style Soal 2](Soal2/style.css)
-
 
 ## Output
 ![Soal1](GambarOutput/Soal1.png)

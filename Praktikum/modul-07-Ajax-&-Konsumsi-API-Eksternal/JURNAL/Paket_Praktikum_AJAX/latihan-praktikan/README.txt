@@ -1,0 +1,1 @@
+Dua proyek praktikum Modul 07 berada pada folder soal-01 dan soal-02. Petunjuk menjalankan tersedia pada README_PRAKTIKAN.md di folder utama.
