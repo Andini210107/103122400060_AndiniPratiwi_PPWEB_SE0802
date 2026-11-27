@@ -154,10 +154,10 @@ Buat `index.html` dan `app.jsx` di folder `soal-02`. Siapkan elemen root pada bo
 Kode sumber program praktikum Modul 07 tersedia pada folder berikut:
 
 1. **Soal 01 – Portal Informasi Praktikum**  
-   [Buka Folder Soal 01](Paket_Praktikum_AJAX/latihan-praktikan/soal-01)
+   [Buka Folder Soal 01](JURNAL/Paket_Praktikum_AJAX/latihan-praktikan/soal-01/)
 
 2. **Soal 02 – Aplikasi Registrasi Peserta React**  
-   [Buka Folder Soal 02](Paket_Praktikum_AJAX/latihan-praktikan/soal-02)
+   [Buka Folder Soal 02](JURNAL/Paket_Praktikum_AJAX/latihan-praktikan/soal-02/)
 
 ## Output
 
