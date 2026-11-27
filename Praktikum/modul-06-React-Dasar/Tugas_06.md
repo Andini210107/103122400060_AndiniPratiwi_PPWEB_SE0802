@@ -125,18 +125,18 @@ Program Tersedia di [Jurnal_Modul06_React](Jurnal_Modul06_React)
 
 Tabel Pengujian Website
 
-| No. | Tindakan | Hasil yang diharapkan | Screenshot |  |
-|---:|---|---|---|---|
-| 1 | Buka aplikasi. | Total 3; hadir 1; belum hadir 2; terlihat 3 peserta. | ![alt text](<Screenshot/01-kondisi-awal.png>) |
-| 2 | Isi form tambah. | Penambahan daftar peserta diterima. | ![alt text](<Screenshot/02-isi-form-tambah>) |
-| 3 | Hasil tambah. | Menampilkan hasil tambah peserta. | ![alt text](<Screenshot/03-hasil-tambah.png>) |
-| 4 | Edit form peserta. | Edit namanya aja, nim dan kelas masih sama. | ![alt text](<Screenshot/04-edit-form.png>) |
-| 5 | Hasil edit peserta. | Total 4; hadir 2; belum hadir 2. Status Budi menjadi hadir. | ![alt text](<Screenshot/05-hasil-edit-form.png>) |
-| 6 | Klik **Tandai hadir** pada Budi. | Budi menjadi hadir, seluruh data menjadi 4, 2, dan 2. | ![alt text](<Screenshot/06-edit-kehadiran-budi.png>) |
-| 7 | Dengan filter Semua kelas, cari nama menggunakan teks ` bU `. | Hanya Budi terlihat; hasil ditampilkan 1. Ringkasan seluruh data tetap 4, 2, dan 2 | ![alt text](<Screenshot/07-pencarian.png>) | 
-| 8 | Hapus-semua-peserta. | Perubahan diterima; seluruh data kehadiran peserta terhapus. | ![alt text](<Screenshot/08-hapus-semua-peserta.png>) |
-| 9 | Kondisi kosong. | Kondisi kosong setelah semua dihapus. | ![alt text](<Screenshot/09-kondisi-kosong.png>) |
-| 10 |coba edit nim sudah digunakan. | Muncul peringatan `Nim sudah digunakan, silahkan coba kembali`. | ![alt text](<Screenshot/10-coba-edit-nim-sudah-digunakan.png>) |
+| No. | Tindakan | Hasil yang diharapkan | Screenshot |
+|---:|---|---|---|
+| 1 | Buka aplikasi. | Total 3; hadir 1; belum hadir 2; terlihat 3 peserta. | ![Kondisi Awal](Screenshots/01-kondisi-awal.png) |
+| 2 | Isi form tambah. | Penambahan daftar peserta diterima. | ![Isi Form Tambah](Screenshots/02-isi-form-tambah.png) |
+| 3 | Hasil tambah. | Menampilkan hasil tambah peserta. | ![Hasil Tambah](Screenshots/03-hasil-tambah.png) |
+| 4 | Edit form peserta. | Edit namanya saja, NIM dan kelas masih sama. | ![Edit Form](Screenshots/04-edit-form.png) |
+| 5 | Hasil edit peserta. | Total 4; hadir 2; belum hadir 2. Status Budi menjadi hadir. | ![Hasil Edit](Screenshots/05-hasil-edit-form.png) |
+| 6 | Klik **Tandai hadir** pada Budi. | Budi menjadi hadir, seluruh data menjadi 4, 2, dan 2. | ![Edit Kehadiran Budi](Screenshots/06-edit-kehadiran-budi.png) |
+| 7 | Dengan filter Semua kelas, cari nama menggunakan teks ` bU `. | Hanya Budi terlihat; hasil ditampilkan 1. Ringkasan seluruh data tetap 4, 2, dan 2. | ![Pencarian](Screenshots/07-pencarian.png) |
+| 8 | Hapus semua peserta. | Perubahan diterima; seluruh data kehadiran peserta terhapus. | ![Hapus Semua Peserta](Screenshots/08-hapus-semua-peserta.png) |
+| 9 | Kondisi kosong. | Kondisi kosong setelah semua dihapus. | ![Kondisi Kosong](Screenshots/09-kondisi-kosong.png) |
+| 10 | Coba edit NIM yang sudah digunakan. | Muncul peringatan `NIM sudah digunakan, silahkan coba kembali`. | ![Validasi NIM Duplikat](Screenshots/10-coba-edit-nim-sudah-digunakan.png) |
 
 ## Deskripsi
 Program Aplikasi Manajemen Peserta Praktikum merupakan aplikasi berbasis web yang dibuat menggunakan React dan Vite. Aplikasi ini digunakan untuk mengelola data peserta praktikum, mulai dari menambahkan, mengedit, menghapus, mencari, hingga memfilter peserta berdasarkan kelas.
